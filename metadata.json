@@ -1,0 +1,5 @@
+{
+  "name": "Fábrica de Prompts PMRJ",
+  "description": "A specialized tool for creating structured Deep Research prompts for PMRJ/FGV exams using the Gemini API.",
+  "requestFramePermissions": []
+}
